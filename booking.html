@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Réservations – Centre Siraj Kinésithérapie</title>
+  <meta name="description" content="Prise de rendez-vous en ligne.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/centre-siraj.png" alt="Centre Siraj" width="40" height="40">
+        <span><strong>Centre Siraj Kinésithérapie</strong></span>
+      </a>
+      <button class="nav-toggle" aria-controls="nav" aria-expanded="false">☰</button>
+      <nav id="nav" class="site-nav">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="booking.html" class="cta" aria-current="page">Réserver</a>
+      </nav>
+      <div class="language-selector">
+        <button class="language-btn active" data-lang="fr">FR</button>
+        <button class="language-btn" data-lang="en">EN</button>
+        <button class="language-btn" data-lang="ar">عربي</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container narrow">
+      <h1>Prendre rendez-vous</h1>
+      <p class="lead">La réservation se fait désormais via WhatsApp. Vous allez être redirigé automatiquement.</p>
+      <p>Si la redirection ne démarre pas, cliquez ici : <a id="booking-wa" class="js-whatsapp-link" href="#">Ouvrir WhatsApp</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container tiny">© <span id="year"></span> Centre Siraj</div>
+  </footer>
+
+  <a class="whatsapp-float" id="whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener" href="#">WA</a>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/translations.js" defer></script>
+  <script src="assets/js/language.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded',function(){
+      // content.js fera aussi la redirection si possible
+    });
+  </script>
+</body>
+</html>

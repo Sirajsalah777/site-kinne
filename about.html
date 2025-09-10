@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos – Centre Siraj Kinésithérapie</title>
+  <meta name="description" content="Présentation du cabinet, parcours et valeurs.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/centre-siraj.png" alt="Centre Siraj" width="40" height="40">
+        <span><strong>Centre Siraj Kinésithérapie</strong></span>
+      </a>
+      <button class="nav-toggle" aria-controls="nav" aria-expanded="false">☰</button>
+      <nav id="nav" class="site-nav">
+        <a href="index.html">Accueil</a>
+        <a href="about.html" aria-current="page">À propos</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="booking.html" class="cta">Réserver</a>
+      </nav>
+      <div class="language-selector">
+        <button class="language-btn active" data-lang="fr">FR</button>
+        <button class="language-btn" data-lang="en">EN</button>
+        <button class="language-btn" data-lang="ar">عربي</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container two-col">
+      <div class="placeholder-media ratio-4x3" aria-label="Photo du praticien"></div>
+      <div>
+        <h1 data-content="about.title">Votre kinésithérapeute</h1>
+        <p data-content="about.bio">Je suis Ali El Mahdi Siraj, kinésithérapeute diplômé et fondateur du Centre Siraj de Kinésithérapie, situé à Témara.
+          j'exerce avec passion en mettant l'accent sur la rigueur professionnelle, l'écoute attentive et une approche centrée sur le patient.
+          mon objectif est de proposer des soins de kinésithérapie modernes et adaptés, permettant une prise en charge personnalisée et efficace, aussi bien pour la rééducation fonctionnelle que pour la récupération après blessure.
+          je m'engage à offrir un accompagnement de qualité, dans un cadre chaleureux et équipé de matériel moderne.</p>
+        <div class="grid-2">
+          <div class="card"><h3>Valeurs</h3><p data-content="about.values">à l'écoute, rigueur, transparence.</p></div>
+          <div class="card"><h3>Approche</h3><p data-content="about.approach">Évaluation précise, objectifs partagés, progression mesurable.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Avis des patients (statique remplacé dynamiquement) -->
+    <section class="reviews-section">
+      <div class="container">
+        <h2>Que disent les patients</h2>
+        <div id="reviews-list" class="reviews-list" aria-live="polite">
+          <!-- Contenu statique initial (sera remplacé s'il y a des avis dynamiques) -->
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">BV</span>
+              <div>
+                <div class="reviews-name">Bastien Viard</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 2 semaines</div>
+              </div>
+            </div>
+            <div class="reviews-text">J’ai consulté Ali pour une séance et je le recommande à 100 % !! Très professionnel, ponctuel, donne de bon conseil.</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">CY</span>
+              <div>
+                <div class="reviews-name">CHIBOUB Youssef</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 2 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Excellente expérience au Centre Siraj de kinésithérapie. Le kiné est très professionnel, à l’écoute et prend vraiment le temps d’expliquer chaque étape du traitement. J’ai ressenti une nette amélioration dès les premières séances. L’ambiance est agréable et les équipements sont modernes. Je recommande vivement !</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">HB</span>
+              <div>
+                <div class="reviews-name">Hanae Benai</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 3 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Excellente séance avec Ali. Il est très à l’écoute, prend le temps d’expliquer chaque étape du traitement. Professionnel, bienveillant et vraiment gentil. Je recommande vivement !</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">MC</span>
+              <div>
+                <div class="reviews-name">Mohamed Chiboub</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 5 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">J'ai traité ma fracture suite à une entorse de cheville chez le centre Siraj de Kinésithérapie. Ali est un kiné compétent et très à l'écoute, je le recommande vivement.</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">AA</span>
+              <div>
+                <div class="reviews-name">Asmae Amghar</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 5 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Rien a dire !! Service irréprochable, un kiné super professionnel, très doué dans son métier, je recommande vivement le centre Siraj.</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">W</span>
+              <div>
+                <div class="reviews-name">Wihad</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 1 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Un jeune passionné doué qui fait bien son boulot. Je recommande vivement.</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">S</span>
+              <div>
+                <div class="reviews-name">ShuisiEXE</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 5 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Excellent travail chez ce centre de kinésithérapie, le kiné Monsieur Siraj très compétent et au top, je recommande!</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">YY</span>
+              <div>
+                <div class="reviews-name">Yass Yass</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 5 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Je recommande fortement Ali. Il est sympa, à l'écoute et très compétent.</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">YM</span>
+              <div>
+                <div class="reviews-name">Yassine Mihi</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 4 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Excellent travail et professionnalisme! Je recommande</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">HL</span>
+              <div>
+                <div class="reviews-name">Hanine Louzal Soussi</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 3 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">excellent kine, je vous le recommende vivement</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">SM</span>
+              <div>
+                <div class="reviews-name">saad maatouf</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 2 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Excellente expérience je recommande</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+
+          <article class="reviews-card">
+            <div class="reviews-header">
+              <span class="reviews-avatar">ML</span>
+              <div>
+                <div class="reviews-name">Mehdi Amine Lahlou Kassi</div>
+                <div class="reviews-rating" aria-label="5 étoiles">★★★★★</div>
+                <div class="reviews-date">il y a 3 mois</div>
+              </div>
+            </div>
+            <div class="reviews-text">Super kine je recommande</div>
+            <div class="reviews-cta" style="margin-top:0.75rem">
+              <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJiyiKRwATpw0RqtkVINDoVz8" target="_blank" rel="noopener">Lire l’avis</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container tiny">© <span id="year"></span> Centre Siraj</div>
+  </footer>
+
+  <a class="whatsapp-float" id="whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener" href="#">WA</a>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/translations.js" defer></script>
+  <script src="assets/js/language.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+{
+  "home": {
+    "heroTitle": "Votre mieux-être, notre priorité",
+    "heroSubtitle": "Soins personnalisés, rééducation fondée sur la science, résultats durables.",
+    "introTitle": "Des soins adaptés à chaque patient",
+    "introText": "Remplacez par votre texte de présentation: public, approches, valeurs."
+  },
+  "about": {
+    "title": "Votre kinésithérapeute",
+    "bio": "Je suis Ali El Mahdi Siraj, kinésithérapeute diplômé et fondateur du Centre Siraj de Kinésithérapie, situé à Témara. j'exerce avec passion en mettant l'accent sur la rigueur professionnelle, l'écoute attentive et une approche centrée sur le patient. mon objectif est de proposer des soins de kinésithérapie modernes et adaptés, permettant une prise en charge personnalisée et efficace, aussi bien pour la rééducation fonctionnelle que pour la récupération après blessure. je m'engage à offrir un accompagnement de qualité, dans un cadre chaleureux et équipé de matériel moderne.",
+    "values": "À l'écoute, rigueur, transparence.",
+    "approach": "Évaluation précise, objectifs partagés, progression mesurable."
+  },
+  "services": {
+    "categories": [
+      {
+        "id": "therapie",
+        "title": "THÉRAPIE",
+        "titleAr": "المعالجة",
+        "services": [
+          {
+            "title": "Rééducation Et Réhabilitation",
+            "titleAr": "الترويض الوظيفي وإعادة التأهيل",
+            "price": "prix/séance",
+            "excerpt": "Rééducation fonctionnelle et réhabilitation complète",
+            "description": "Programmes de rééducation personnalisés pour restaurer la fonction et améliorer la qualité de vie."
+          },
+          {
+            "title": "Rééducation en Rhumatologie",
+            "titleAr": "أمراض الروماتزم",
+            "price": "prix/séance",
+            "excerpt": "Traitement des affections rhumatismales",
+            "description": "Soins spécialisés pour les pathologies rhumatismales et articulaires."
+          },
+          {
+            "title": "Rééducation en Traumatologie",
+            "titleAr": "العظام والمفاصل",
+            "price": "prix/séance",
+            "excerpt": "Rééducation post-traumatique",
+            "description": "Rééducation spécialisée après traumatismes et chirurgies orthopédiques."
+          },
+          {
+            "title": "Rééducation en Neuro/Neurochirurgie",
+            "titleAr": "الجهاز العصبي وجراحة الأعصاب",
+            "price": "prix/séance",
+            "excerpt": "Rééducation neurologique",
+            "description": "Rééducation spécialisée pour les pathologies neurologiques et post-chirurgicales."
+          },
+          {
+            "title": "Kiné Respiratoire (Adultes)",
+            "titleAr": "أمراض الجهاز التنفسي (الكبار)",
+            "price": "prix/séance",
+            "excerpt": "Rééducation respiratoire",
+            "description": "Techniques de rééducation respiratoire pour adultes."
+          },
+          {
+            "title": "Rééducation en Cardio-vasculaire",
+            "titleAr": "إعادة تأهيل القلب والأوعية الدموية",
+            "price": "prix/séance",
+            "excerpt": "Rééducation cardiovasculaire",
+            "description": "Programmes de rééducation pour pathologies cardiovasculaires."
+          },
+          {
+            "title": "Ultrasons/Électro-stimulation",
+            "titleAr": "الموجات فوق الصوتية / التحفيز الكهربائي",
+            "price": "prix/séance",
+            "excerpt": "Techniques de physiothérapie",
+            "description": "Utilisation des ultrasons et de l'électrostimulation pour le traitement."
+          },
+          {
+            "title": "Rééducation Et Préparation Des Sportifs",
+            "titleAr": "الترويض والإعداد البدني للرياضيين",
+            "price": "prix/séance",
+            "excerpt": "Préparation physique sportive",
+            "description": "Rééducation et préparation physique spécialisée pour sportifs."
+          },
+          {
+            "title": "Thérapie Manuelle",
+            "titleAr": "تقويم الأعضاء",
+            "price": "prix/séance",
+            "excerpt": "Techniques manuelles",
+            "description": "Techniques de thérapie manuelle pour le traitement des dysfonctions."
+          },
+          {
+            "title": "Pressothérapie",
+            "titleAr": "العلاج بالضغط",
+            "price": "prix/séance",
+            "excerpt": "Thérapie par pression",
+            "description": "Traitement par pressothérapie pour améliorer la circulation."
+          },
+          {
+            "title": "Gymnastique Médicale",
+            "titleAr": "الترويض الحركي",
+            "price": "prix/séance",
+            "excerpt": "Exercices thérapeutiques",
+            "description": "Programmes d'exercices thérapeutiques personnalisés."
+          },
+          {
+            "title": "Massage Thérapeutique",
+            "titleAr": "التدليك الطبي",
+            "price": "prix/séance",
+            "excerpt": "Massage à visée thérapeutique",
+            "description": "Massage thérapeutique pour le traitement des douleurs et tensions."
+          },
+          {
+            "title": "Chiropractie",
+            "titleAr": "كيروبراكتك",
+            "price": "prix/séance",
+            "excerpt": "Traitement chiropratique",
+            "description": "Soins chiropratiques pour l'alignement vertébral et articulaire."
+          }
+        ]
+      },
+      {
+        "id": "bien-etre",
+        "title": "BIEN-ÊTRE",
+        "titleAr": "الراحة الجسدية",
+        "services": [
+          {
+            "title": "Massage Décontracturant Et Relaxant",
+            "titleAr": "تدليك الاسترخاء",
+            "price": "prix/séance",
+            "excerpt": "Détente et relaxation",
+            "description": "Massage relaxant pour la détente musculaire et le bien-être général."
+          },
+          {
+            "title": "Entraînement Personnalisé",
+            "titleAr": "تدريب شخصي",
+            "price": "prix/séance",
+            "excerpt": "Programme d'entraînement sur mesure",
+            "description": "Programmes d'entraînement personnalisés adaptés à vos objectifs."
+          },
+          {
+            "title": "Hijama Médical",
+            "titleAr": "الحجامة الطبية",
+            "price": "prix/séance",
+            "excerpt": "Thérapie traditionnelle",
+            "description": "Traitement par hijama (ventouses) selon les principes de la médecine traditionnelle."
+          },
+          {
+            "title": "Acupuncture",
+            "titleAr": "الوخز بالإبر",
+            "price": "prix/séance",
+            "excerpt": "Médecine traditionnelle chinoise",
+            "description": "Traitement par acupuncture pour l'équilibre énergétique et le bien-être."
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "address": "Centre Siraj de kinésithérapie, Rue Arfoud, Temara",
+    "phone": "0664006977",
+    "phoneHref": "tel:+212664006977",
+    "email": "Ali.elmahdi@gmail.com",
+    "emailHref": "mailto:Ali.elmahdi@gmail.com",
+    "whatsapp": "212664006977",
+    "socials": {"facebook": "https://facebook.com/", "instagram": "https://instagram.com/"}
+  },
+  "google": {
+    "apiKey": "AIzaSyAfUc7pgERsLIF668KTWGZdmLHGis1lAw4",
+    "placeId": "ChIJiyiKRwATpw0RqtkVINDoVz8"
+  },
+  "whatsappPreset": "Bonjour, je souhaite prendre rendez-vous au Centre Siraj."
+}

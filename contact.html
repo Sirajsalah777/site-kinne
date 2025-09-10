@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Centre Siraj Kinésithérapie</title>
+  <meta name="description" content="Coordonnées et plan d'accès.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/centre-siraj.png" alt="Centre Siraj" width="40" height="40">
+        <span><strong>Centre Siraj Kinésithérapie</strong></span>
+      </a>
+      <button class="nav-toggle" aria-controls="nav" aria-expanded="false">☰</button>
+      <nav id="nav" class="site-nav">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="#" class="cta js-whatsapp-link">Réserver</a>
+      </nav>
+      <div class="language-selector">
+        <button class="language-btn active" data-lang="fr">FR</button>
+        <button class="language-btn" data-lang="en">EN</button>
+        <button class="language-btn" data-lang="ar">عربي</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container two-col">
+      <div>
+        <h1>Contact</h1>
+        <ul class="contact-list">
+          <li><strong>Adresse:</strong> <span data-content="contact.address">Votre adresse</span></li>
+          <li>
+            <strong>Téléphone:</strong>
+            <a data-content="contact.phoneHref" data-attr="href" href="#" class="contact-link">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.72 19.72 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.72 19.72 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.86.31 1.7.57 2.5a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.58-1.09a2 2 0 0 1 2.11-.45c.8.26 1.64.45 2.5.57A2 2 0 0 1 22 16.92z"></path></svg>
+              <span data-content="contact.phone">Votre numéro</span>
+            </a>
+          </li>
+          <li>
+            <strong>Email:</strong>
+            <a data-content="contact.emailHref" data-attr="href" href="#" class="contact-link">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span data-content="contact.email">vous@exemple.com</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="placeholder-media ratio-16x9" aria-label="Emplacement carte Google Maps"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container tiny">© <span id="year"></span> Centre Siraj</div>
+  </footer>
+
+  <a class="whatsapp-float" id="whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener" href="#">WA</a>
+  <script src="assets/js/content.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/translations.js" defer></script>
+  <script src="assets/js/language.js" defer></script>
+</body>
+</html>
